@@ -31,6 +31,10 @@ Several skills from this project will be useful in future programming courses an
 
 I focused on keeping the code organized and using understandable variable and function names. I also used comments where they helped explain what different parts of the program were doing. The program uses separate functions for different tasks, which makes it easier to locate problems and make changes without rewriting everything. This structure would also make it easier to add new features in the future.
 
+### 6. What Did You Learn From Completing This Project?
+
+This project helped me understand how programming can be used to solve real-world problems. Before working on Corner Grocer, I had less experience working with files and organizing information in C++. I learned how important it is to test different parts of a program and make sure everything works together. I also learned that debugging is a normal part of programming and that taking the time to understand an error makes it easier to fix. Overall, this project gave me more confidence in my programming abilities and helped prepare me for future projects.
+
 ## Conclusion
 
 Overall, the Corner Grocer project helped me become more comfortable working with C++ and understanding how programming concepts can solve practical problems. It gave me experience working with input files, organizing information, and creating a program that someone could actually use. I can take what I learned from this project and apply it to more advanced programming assignments in the future.
